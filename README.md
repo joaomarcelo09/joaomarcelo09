@@ -10,6 +10,10 @@
   <img src="./assets/cat_dance_optimized.gif" width="300"/>
 </p>
 
+<a href="./assets/cat_dance.mp3">
+  <img src="./assets/cat_dance_square.gif" width="300"/>
+</a>
+
 ###
 
 <h2 align="center">Development</h2>
