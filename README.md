@@ -10,12 +10,6 @@
   <img src="./assets/cat_dance_optimized.gif" width="300"/>
 </p>
 
-<p align="center">
-  <a href="./assets/cat_dance.mp3">
-    <img src="https://img.shields.io/badge/♫_Listen_to_music-8000D1?style=for-the-badge"/>
-  </a>
-</p>
-
 ###
 
 <h2 align="center">Development</h2>
